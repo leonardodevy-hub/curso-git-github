@@ -3,3 +3,4 @@ cd -> move entre diretórios
 pwd -> mpstra diretório de trablaho
 cat -> exibe conteúdo do arquivo
 rm -> remove arquivo ou diretório
+rm - rf -> remove de forma recrusiva e forcada
