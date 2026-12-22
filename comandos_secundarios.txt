@@ -3,3 +3,5 @@ Este arquivo contém informações adicionais para git
 - primeiro comando
 - segundo comando
 
+# Comandos mais genéricos
+- comandos tranhos
