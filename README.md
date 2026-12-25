@@ -8,6 +8,8 @@ Confira tudo o que temos no nosso YouTube. É grátis! Segue o link:
 
 [Curso Git 2026](https://youtube.com/@teomwwhy)
 
+Estudando Git e GitHub em 2026
+
 
 ## Fluxo de trabalho Git local
 
